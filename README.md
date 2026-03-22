@@ -1,2 +1,2 @@
 # Kerberos
-A minial implementation of the Kerberos Authentication System!
+A minial implementation of Kerberos Authentication System
